@@ -1,4 +1,4 @@
-# <div align="center">🌐 HARSH RANJAN | SOFTWARE ENGINEER INTERN</div>
+# <div align="center">🌐 HARSH RANJAN | Product Manager</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&animation=twinkling&color=gradient&customColorList=0,2,2,5,30&height=300&section=header&text=System%20Architecture%20Maestro&fontSize=60&fontAlignY=35&animation=fadeIn&fontColor=white" width="100%"/>
